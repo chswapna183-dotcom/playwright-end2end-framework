@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Playwright End-to-End Framework (TypeScript)
 
 This repository contains a complete Playwright automation framework built with **TypeScript**, supporting:
@@ -162,3 +163,6 @@ npm run report:allure:open
 - Put reusable API calls into `api/` helpers.
 - Keep environment-specific values in `config/` (not hardcoded in tests).
 - Use `screenshot: only-on-failure`, `video: retain-on-failure`, and `trace: on-first-retry` (already configured).
+=======
+# playwright-end2end-framework
+>>>>>>> 3c30c7041af72cb14433f4a7335c5f7d47dc8832
